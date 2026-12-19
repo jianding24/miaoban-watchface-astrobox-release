@@ -3,14 +3,16 @@
     "id": "979801230201",
     "restype": "watchface",
     "name": "喵伴表盘",
-    "description": "免费的治愈小猫互动表盘，支持天气、压力、步数、电量、日期时间和专注体验；搭配已激活的喵伴应用，可同步小窝装饰与宠物信息，解锁摸猫互动和更多任务。单击猫咪互动，双击进入「喵伴时刻」，任务完成后打开喵伴应用领取收获。点击表盘左上角或顶部区域进入设置。",
+    "description": "免费的治愈小猫互动表盘。小猫会跟着手环的压力数据换表情，表盘也支持天气、步数、电量和日期时间。双击猫咪进入「喵伴时刻」，可体验 5 分钟陪伴专注。搭配已激活的喵伴应用，可同步小窝装饰和宠物信息，解锁单击摸猫、可调时长的专注和更多任务。任务完成后打开喵伴应用领取收获。点击表盘左上角或顶部区域进入设置。详情图包含压力状态和专注跨页效果演示。",
     "preview": [
-      "media/preview-9pro-10pro.png",
+      "media/preview-home-cat-touch.webp",
+      "media/preview-stress-cat.webp",
+      "media/preview-focus-cross-page-v3.webp",
       "media/preview-aod-9pro-10pro.png",
       "media/preview-settings.png",
       "media/preview-task.png",
-      "media/preview-rw5-rw6.png",
-      "media/preview-band10.png"
+      "media/preview-band10.png",
+      "media/preview-rw5-rw6.png"
     ],
     "icon": "media/icon.png",
     "cover": "media/cover.jpg",
@@ -40,10 +42,14 @@
   ],
   "downloads": {
     "xmb9": {
-      "version": "1.2.2",
-      "file_name": "downloads/miaoban-watchface-band9-1.2.2.face",
-      "versionCode": 66050,
+      "version": "1.2.3",
+      "file_name": "downloads/miaoban-watchface-band9-1.2.3.face",
+      "versionCode": 66051,
       "updatelogs": [
+        {
+          "version": "1.2.3",
+          "content": "联动专注会记住上次使用的时长。"
+        },
         {
           "version": "1.2.2",
           "content": "调整钓鱼奖励：成功收线得1个小鱼干，每次最多3个、每天最多6个；优化任务提示显示。"
@@ -59,10 +65,14 @@
       ]
     },
     "xmb9p": {
-      "version": "1.2.2",
-      "file_name": "downloads/miaoban-watchface-9pro-10pro-1.2.2.face",
-      "versionCode": 66050,
+      "version": "1.2.3",
+      "file_name": "downloads/miaoban-watchface-9pro-10pro-1.2.3.face",
+      "versionCode": 66051,
       "updatelogs": [
+        {
+          "version": "1.2.3",
+          "content": "联动专注会记住上次使用的时长。"
+        },
         {
           "version": "1.2.2",
           "content": "调整钓鱼奖励：成功收线得1个小鱼干，每次最多3个、每天最多6个；优化任务提示显示。"
@@ -78,10 +88,14 @@
       ]
     },
     "xmb10": {
-      "version": "1.2.2",
-      "file_name": "downloads/miaoban-watchface-band10-1.2.2.face",
-      "versionCode": 66050,
+      "version": "1.2.3",
+      "file_name": "downloads/miaoban-watchface-band10-1.2.3.face",
+      "versionCode": 66051,
       "updatelogs": [
+        {
+          "version": "1.2.3",
+          "content": "联动专注会记住上次使用的时长。"
+        },
         {
           "version": "1.2.2",
           "content": "调整钓鱼奖励：成功收线得1个小鱼干，每次最多3个、每天最多6个；优化任务提示显示。"
@@ -97,10 +111,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "1.2.2",
-      "file_name": "downloads/miaoban-watchface-band10-1.2.2.face",
-      "versionCode": 66050,
+      "version": "1.2.3",
+      "file_name": "downloads/miaoban-watchface-band10-1.2.3.face",
+      "versionCode": 66051,
       "updatelogs": [
+        {
+          "version": "1.2.3",
+          "content": "联动专注会记住上次使用的时长。"
+        },
         {
           "version": "1.2.2",
           "content": "调整钓鱼奖励：成功收线得1个小鱼干，每次最多3个、每天最多6个；优化任务提示显示。"
@@ -116,10 +134,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.2.2",
-      "file_name": "downloads/miaoban-watchface-9pro-10pro-1.2.2.face",
-      "versionCode": 66050,
+      "version": "1.2.3",
+      "file_name": "downloads/miaoban-watchface-9pro-10pro-1.2.3.face",
+      "versionCode": 66051,
       "updatelogs": [
+        {
+          "version": "1.2.3",
+          "content": "联动专注会记住上次使用的时长。"
+        },
         {
           "version": "1.2.2",
           "content": "调整钓鱼奖励：成功收线得1个小鱼干，每次最多3个、每天最多6个；优化任务提示显示。"
@@ -135,10 +157,14 @@
       ]
     },
     "xmrw5": {
-      "version": "1.2.2",
-      "file_name": "downloads/miaoban-watchface-rw5-rw6-1.2.2.face",
-      "versionCode": 66050,
+      "version": "1.2.3",
+      "file_name": "downloads/miaoban-watchface-rw5-rw6-1.2.3.face",
+      "versionCode": 66051,
       "updatelogs": [
+        {
+          "version": "1.2.3",
+          "content": "联动专注会记住上次使用的时长。"
+        },
         {
           "version": "1.2.2",
           "content": "调整钓鱼奖励：成功收线得1个小鱼干，每次最多3个、每天最多6个；优化任务提示显示。"
@@ -154,10 +180,14 @@
       ]
     },
     "xmrw5xring": {
-      "version": "1.2.2",
-      "file_name": "downloads/miaoban-watchface-rw5-rw6-1.2.2.face",
-      "versionCode": 66050,
+      "version": "1.2.3",
+      "file_name": "downloads/miaoban-watchface-rw5-rw6-1.2.3.face",
+      "versionCode": 66051,
       "updatelogs": [
+        {
+          "version": "1.2.3",
+          "content": "联动专注会记住上次使用的时长。"
+        },
         {
           "version": "1.2.2",
           "content": "调整钓鱼奖励：成功收线得1个小鱼干，每次最多3个、每天最多6个；优化任务提示显示。"
@@ -173,10 +203,14 @@
       ]
     },
     "xmrw6": {
-      "version": "1.2.2",
-      "file_name": "downloads/miaoban-watchface-rw5-rw6-1.2.2.face",
-      "versionCode": 66050,
+      "version": "1.2.3",
+      "file_name": "downloads/miaoban-watchface-rw5-rw6-1.2.3.face",
+      "versionCode": 66051,
       "updatelogs": [
+        {
+          "version": "1.2.3",
+          "content": "联动专注会记住上次使用的时长。"
+        },
         {
           "version": "1.2.2",
           "content": "调整钓鱼奖励：成功收线得1个小鱼干，每次最多3个、每天最多6个；优化任务提示显示。"
@@ -192,10 +226,14 @@
       ]
     },
     "xmb11": {
-      "version": "1.2.2",
-      "file_name": "downloads/miaoban-watchface-band10-1.2.2.face",
-      "versionCode": 66050,
+      "version": "1.2.3",
+      "file_name": "downloads/miaoban-watchface-band10-1.2.3.face",
+      "versionCode": 66051,
       "updatelogs": [
+        {
+          "version": "1.2.3",
+          "content": "联动专注会记住上次使用的时长。"
+        },
         {
           "version": "1.2.2",
           "content": "调整钓鱼奖励：成功收线得1个小鱼干，每次最多3个、每天最多6个；优化任务提示显示。"
@@ -211,10 +249,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "1.2.2",
-      "file_name": "downloads/miaoban-watchface-band10-1.2.2.face",
-      "versionCode": 66050,
+      "version": "1.2.3",
+      "file_name": "downloads/miaoban-watchface-band10-1.2.3.face",
+      "versionCode": 66051,
       "updatelogs": [
+        {
+          "version": "1.2.3",
+          "content": "联动专注会记住上次使用的时长。"
+        },
         {
           "version": "1.2.2",
           "content": "调整钓鱼奖励：成功收线得1个小鱼干，每次最多3个、每天最多6个；优化任务提示显示。"
